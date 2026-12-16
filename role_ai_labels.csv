@@ -1,0 +1,145 @@
+﻿job_id,role_clean,reason
+6023345,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+5993131,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+5889461,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+5810071,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+4151598,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+6058168,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+6058063,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+6035127,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+6008487,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+5966294,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+5959678,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+5957984,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+5941212,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+5933380,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+5905488,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+5873769,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+5765286,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+5407606,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+5173368,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+5985134,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+5951118,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+5940383,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+5600841,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+5277603,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+6010110,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+5716506,Data Analyst,analysis/reporting/insights or SQL data-quality profiling
+5876077,Data Engineer,builds pipelines / data platform / ingestion
+5447826,Data Engineer,builds pipelines / data platform / ingestion
+5205459,Data Engineer,builds pipelines / data platform / ingestion
+4985131,Data Engineer,builds pipelines / data platform / ingestion
+6024305,Data Engineer,builds pipelines / data platform / ingestion
+5650043,Data Engineer,builds pipelines / data platform / ingestion
+5574312,Data Engineer,builds pipelines / data platform / ingestion
+5744637,Data Engineer,builds pipelines / data platform / ingestion
+6067175,Data Scientist,predictive or ML modelling
+6067174,Data Scientist,predictive or ML modelling
+6064443,Data Scientist,predictive or ML modelling
+6063858,Data Scientist,predictive or ML modelling
+6032965,Data Scientist,predictive or ML modelling
+5859492,Data Scientist,predictive or ML modelling
+5859490,Data Scientist,predictive or ML modelling
+5920260,Data Scientist,predictive or ML modelling
+5895895,BI Analyst,Power BI reports/dashboards and reporting data products
+5895894,BI Analyst,Power BI reports/dashboards and reporting data products
+6053249,Business Analyst,bridges business requirements and data/tech teams
+5798287,Business Analyst,bridges business requirements and data/tech teams
+5505763,Business Analyst,bridges business requirements and data/tech teams
+5964892,Business Analyst,bridges business requirements and data/tech teams
+5955832,Analytics Engineer,builds dbt data models and metrics
+6048673,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6032255,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6031879,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5998926,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5998925,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5927414,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5870942,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5850383,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5714432,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5537219,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5455974,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+4164311,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+4164303,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6063556,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6057961,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6056956,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6053515,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6050417,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6047721,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6045343,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6041688,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6037130,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6036526,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6028761,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6022570,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6021451,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6018412,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6014979,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6014089,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6011197,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6009575,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6008243,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5993970,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5984348,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5975755,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5973234,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5971360,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5954610,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5952563,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5944621,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5931882,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5926961,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5920205,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5917233,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5903060,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5902989,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5892451,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5890151,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5867868,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5829764,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5827387,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5814762,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5790923,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5789741,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5751189,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5737690,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5728802,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5720216,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5693522,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5663392,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5662262,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5637468,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5576948,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5465843,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5427859,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5336983,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5212735,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+4153891,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+4144662,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6031297,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6022590,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5989593,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5986254,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5959245,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5958999,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5958996,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5947553,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5947550,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5937357,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5937355,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5931888,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5893695,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5402785,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6051324,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+6019940,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5972152,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5939234,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5936850,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5868401,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5764243,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5661490,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5660159,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5483763,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5118543,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
+5762724,Other,"governance, privacy/security, migration/conversion, support, research/market, procurement, clinical risk or other non-analytics work"
